@@ -1,7 +1,5 @@
 # hp-ubuntu-workstation
 
-# hp-ubuntu-workstation
-
 ## Overview
 This project documents the recovery and transformation of an HP laptop with a failed Windows boot drive into a dedicated Linux workstation for AWS Cloud Security and Pentesting labs.
 
